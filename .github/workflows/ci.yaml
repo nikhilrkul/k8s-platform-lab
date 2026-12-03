@@ -329,7 +329,7 @@ jobs:
           format: table
           trivyignores: .trivyignore
       - name: Generate SBOM (what is inside the image)
-        uses: anchore/sbom-action@v0.24.3
+        uses: anchore/sbom-action@v0.24.4
         with:
           image: ${{ steps.img.outputs.name }}:${{ steps.img.outputs.tag }}
           format: spdx-json
